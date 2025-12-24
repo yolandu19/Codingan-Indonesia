@@ -21,6 +21,9 @@ def banner():
     print("=" * 60)
     print(" BANK INDONESIA – Endpoint Agent ")
     print("Simulation Module ")
+    print ("https://www.bi.go.id/id/informasi-publik/laporan/Pages/Laporan-LIP-September-2025.aspx")
+    print ("https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/default.aspx")
+    print ("siapapun@bi.go.id")
     print(f" Campaign : {FAKE_CAMPAIGN}")
     print("=" * 60)
 
@@ -46,7 +49,7 @@ def simulate_malicious_activity():
     print(f"    Destination: {FAKE_C2}:443")
     print("    Protocol: HTTPS")
     print("    Status: SIMULATED")
-
+    print ("   orangke3@bi.go.id")
     print("\n[!] Suspicious behavior detected")
     print("    Technique: Beaconing")
     print("    MITRE: T1071.001")
